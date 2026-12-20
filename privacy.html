@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><script>/* защита от встраивания в чужие страницы (кликджекинг); Метрика/Вебвизор разрешены */(function(){if(window.top===window.self)return;var a=location.ancestorOrigins,ok=/^https:\/\/([a-z0-9-]+\.)*(metrika\.yandex\.(ru|com|by|kz|uz|com\.tr)|webvisor\.com)$/;if(a&&a.length&&ok.test(a[a.length-1]))return;document.documentElement.style.display="none";try{window.top.location.href=location.href}catch(e){}})();</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://mc.yandex.ru https://mc.yandex.com https://yastatic.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://images.unsplash.com https://mc.yandex.ru https://mc.yandex.com; connect-src 'self' https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.com; frame-src blob: https://mc.yandex.ru https://mc.yandex.com; child-src blob: https://mc.yandex.ru https://mc.yandex.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<title>Политика обработки персональных данных — AC+ Team</title>
+<meta name="description" content="Какие данные посетителей сайта acplusteam.ru получает AC+ Team, зачем, кому передаёт и как ими управлять.">
+<link rel="canonical" href="https://acplusteam.ru/privacy.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap">
+<script>try{var t=localStorage.getItem("acplus-theme");document.documentElement.dataset.theme=(t==="light"||t==="dark")?t:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<style>
+/* Стиль v2 «чёрный хром» — те же цвета, шрифты и элементы, что на главной */
+:root{
+  --bg:#000;--surface-solid:#0C0C0F;--border:rgba(255,255,255,.1);--border-bright:rgba(255,255,255,.24);
+  --text:#F7F7FA;--text-muted:#8E8E9E;--field:rgba(0,0,0,.6);--accent:#C9BCFC;--focus:#A78BFA;--err:#FB7185;
+  --chrome-grad:linear-gradient(135deg,#FFFFFF 0%,#A1A1B5 48%,#FFFFFF 100%);
+  --btn-grad:linear-gradient(135deg,#FFFFFF 0%,#D4D4DF 50%,#FFFFFF 100%);--btn-ink:#050507;
+  --chip-on:#FFFFFF;--chip-on-ink:#000;--bar:linear-gradient(90deg,#FFFFFF,#B9A6FB);
+  --radius-md:14px;--radius-lg:22px;
+}
+[data-theme="light"]{
+  --bg:#FAFAFC;--surface-solid:#FFFFFF;--border:rgba(15,23,42,.09);--border-bright:rgba(15,23,42,.22);
+  --text:#0D0E12;--text-muted:#5A5F70;--field:#F4F5F8;--accent:#5B32C9;--focus:#6D28D9;--err:#BE123C;
+  --chrome-grad:linear-gradient(135deg,#0D0E12 0%,#525866 48%,#181A20 100%);
+  --btn-grad:linear-gradient(135deg,#0D0E12 0%,#2A2D3A 50%,#0D0E12 100%);--btn-ink:#FFFFFF;
+  --chip-on:#0D0E12;--chip-on-ink:#FFF;--bar:linear-gradient(90deg,#0D0E12,#6D28D9);
+}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+html{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Manrope',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;transition:background-color .28s ease,color .28s ease}
+#chromeCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+[data-theme="light"] #chromeCanvas{opacity:.7}
+a{color:var(--text)}
+h1,h2{font-weight:700;letter-spacing:-.03em}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.serif{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:0;color:var(--accent)}
+
+/* Шапка — как на главной */
+.header-wrap{position:sticky;top:14px;z-index:100;padding:0 16px}
+.header{max-width:860px;margin:0 auto;background:rgba(10,10,14,.72);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:999px;padding:9px 10px 9px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 12px 36px rgba(0,0,0,.6)}
+[data-theme="light"] .header{background:rgba(255,255,255,.78);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 12px 32px rgba(15,23,42,.07)}
+.logo{display:inline-flex;align-items:baseline;gap:7px;text-decoration:none;min-height:32px;padding-top:4px}
+.logo-chrome{font-weight:700;font-size:20px;letter-spacing:-.03em;background:var(--chrome-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.logo-tag{font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--text-muted)}
+.header-actions{display:flex;align-items:center;gap:8px}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--text);cursor:pointer;flex-shrink:0;transition:background .2s,border-color .2s,transform .18s}
+.theme-toggle:hover{background:rgba(255,255,255,.12);border-color:var(--border-bright);transform:translateY(-1px)}
+[data-theme="light"] .theme-toggle{background:rgba(255,255,255,.8)}
+.theme-toggle svg{width:17px;height:17px;display:block}
+.theme-toggle .icon-sun{display:none}[data-theme="light"] .theme-toggle .icon-sun{display:block}[data-theme="light"] .theme-toggle .icon-moon{display:none}
+
+/* Кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px 'Manrope',sans-serif;min-height:48px;padding:12px 26px;border-radius:999px;border:1px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .18s,box-shadow .2s,background .2s,border-color .2s}
+.btn-chrome{background:var(--btn-grad);color:var(--btn-ink);box-shadow:0 0 28px rgba(255,255,255,.16)}
+.btn-chrome:hover{transform:translateY(-1px);box-shadow:0 4px 32px rgba(255,255,255,.28)}
+[data-theme="light"] .btn-chrome{box-shadow:0 8px 24px rgba(15,23,42,.18)}
+.btn-glass{background:rgba(255,255,255,.05);color:var(--text);border-color:var(--border);box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.btn-glass:hover{background:rgba(255,255,255,.1);border-color:var(--border-bright)}
+[data-theme="light"] .btn-glass{background:rgba(255,255,255,.85)}
+.btn.small{min-height:38px;padding:8px 16px;font-size:14px;font-weight:500}
+.btn[disabled]{opacity:.6;cursor:wait;transform:none}
+
+/* Вступление */
+.wrap{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:48px 20px calc(40px + env(safe-area-inset-bottom,0px))}
+.intro{margin-bottom:28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.04em;color:var(--text-muted);margin-bottom:20px}
+[data-theme="light"] .eyebrow{background:rgba(255,255,255,.8)}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--chrome-grad);box-shadow:0 0 10px rgba(167,139,250,.8)}
+.intro h1{font-weight:800;font-size:clamp(34px,5.6vw,58px);line-height:1.04;margin-bottom:16px}
+.intro h1 span{display:block;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:0;color:var(--accent)}
+.intro p{color:var(--text-muted);font-size:16px;max-width:60ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{font-size:13px;padding:6px 12px;border-radius:999px;border:1px solid var(--border-bright);color:var(--text-muted)}
+
+/* Карточка анкеты — как финальный блок главной */
+.card{position:relative;border-radius:30px;overflow:hidden;background:var(--surface-solid);border:1px solid var(--border-bright);padding:clamp(22px,4.5vw,48px)}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 45% at 50% 0%,#000,transparent);mask-image:radial-gradient(70% 45% at 50% 0%,#000,transparent)}
+.card>*{position:relative}
+.prog{display:flex;flex-direction:column;gap:10px;margin-bottom:30px}
+.prog .row{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-muted)}
+.prog .row b{color:var(--text);font-weight:600}
+.bar{height:4px;border-radius:9px;background:var(--border);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--bar);border-radius:9px;transition:width .35s}
+fieldset{border:0;display:none;flex-direction:column;gap:24px;min-width:0}
+fieldset.on{display:flex;animation:in .35s cubic-bezier(.22,1,.36,1)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+legend{padding:0;margin-bottom:26px}
+legend h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1}
+legend p{margin-top:8px;color:var(--text-muted);font-size:15px}
+.q{display:flex;flex-direction:column;gap:8px;min-width:0}
+.q>label,.q>.lbl{font-weight:600;font-size:15px}
+.q small{color:var(--text-muted);font-size:13.5px;margin-top:-4px}
+.q .opt{font-weight:400;color:var(--text-muted);font-size:13.5px}
+input[type=text],textarea{width:100%;padding:14px 16px;border-radius:var(--radius-md);border:1px solid var(--border);background:var(--field);color:var(--text);font:15px 'Manrope',sans-serif}
+[data-theme="light"] input[type=text],[data-theme="light"] textarea{border-color:rgba(15,23,42,.12)}
+input::placeholder,textarea::placeholder{color:#6B6B7A}
+[data-theme="light"] input::placeholder,[data-theme="light"] textarea::placeholder{color:#8A90A2}
+textarea{resize:vertical;min-height:96px}
+input[type=text]:focus,textarea:focus{outline:none;border-color:rgba(255,255,255,.55);box-shadow:0 0 0 3px rgba(167,139,250,.35)}
+[data-theme="light"] input[type=text]:focus,[data-theme="light"] textarea:focus{border-color:rgba(15,23,42,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:42px;padding:9px 16px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.04);font-size:14px;transition:background .16s,border-color .16s,color .16s}
+[data-theme="light"] .chip span{background:rgba(255,255,255,.78)}
+.chip:hover span{border-color:var(--border-bright)}
+.chip input:checked+span{background:var(--chip-on);border-color:var(--chip-on);color:var(--chip-on-ink);font-weight:600}
+.chip input:focus-visible+span{outline:2px solid var(--focus);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.er{color:var(--err);font-size:13px}.er:empty{display:none}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:34px;flex-wrap:wrap}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--text-muted);cursor:pointer}
+.consent input{width:22px;height:22px;margin:0;accent-color:var(--focus);flex:0 0 auto}
+.saved{font-size:13px;color:var(--text-muted);text-align:center;margin-top:16px}.saved:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Готово */
+.done{display:none;flex-direction:column;align-items:flex-start;gap:16px}
+.done.on{display:flex;animation:in .4s ease}
+.done .ok{width:60px;height:60px;border-radius:18px;background:var(--chrome-grad);color:var(--bg);display:grid;place-items:center;box-shadow:0 20px 50px -12px rgba(124,92,240,.55)}
+.done .ok svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.done h2{font-size:clamp(28px,4.2vw,42px);line-height:1.08}
+.done p,.done ol{color:var(--text-muted)}
+.done ol{padding-left:22px;display:grid;gap:6px}
+.fallback{width:100%;display:none;flex-direction:column;gap:10px;padding:18px;border-radius:var(--radius-lg);border:1px solid var(--border-bright);background:rgba(255,255,255,.04)}
+.fallback.on{display:flex}
+.fallback textarea{min-height:160px;font:13px/1.5 ui-monospace,monospace}
+
+.sig{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:8px 20px 36px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:var(--text-muted);font-size:13px}
+.sig a{color:var(--text-muted);display:inline-block;padding:4px 0}.sig a:hover{color:var(--text)}
+.sig .serif{font-size:17px;color:var(--text)}
+
+@media (max-width:600px){
+  .two{grid-template-columns:minmax(0,1fr)}
+  .header{padding-left:18px}.home-txt{display:none}
+  .wrap{padding-top:36px}
+  .nav .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== Страница «Проверка сайта» ===== */
+.sec{margin:56px 0 0}
+.sec-h{margin-bottom:22px}
+.sec-h .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:8px}
+.sec-h h2{font-size:clamp(26px,3.6vw,38px);line-height:1.1}
+.sec-h p{color:var(--text-muted);margin-top:8px;max-width:62ch}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{border:1px solid var(--border);background:rgba(255,255,255,.03);border-radius:var(--radius-lg);padding:22px;display:flex;flex-direction:column;gap:8px}
+[data-theme="light"] .tile{background:rgba(255,255,255,.82)}
+.tile .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid var(--border-bright);color:var(--accent);margin-bottom:6px}
+[data-theme="light"] .tile .ic{background:#fff}
+.tile .ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile h3{font-size:17px;letter-spacing:-.01em}
+.tile p{color:var(--text-muted);font-size:14.5px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:st}
+.step{border-top:1px solid var(--border-bright);padding-top:16px}
+.step b{display:block;font-size:13px;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{color:var(--text-muted);font-size:14.5px}
+.card-h{margin-bottom:26px}
+.card-h h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1}
+.card-h p{margin-top:8px;color:var(--text-muted);font-size:15px}
+.fgrid{display:flex;flex-direction:column;gap:22px}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:8px}
+.submit-row small{color:var(--text-muted);font-size:13px;max-width:40ch}
+.status{color:var(--err);font-size:14px}.status:empty{display:none}
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{border:1px solid var(--border);border-radius:var(--radius-md);background:rgba(255,255,255,.03);padding:0 18px}
+[data-theme="light"] .faq details{background:rgba(255,255,255,.82)}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:16px;padding:16px 28px 16px 0;position:relative;min-height:24px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:13px;font-size:22px;font-weight:400;color:var(--text-muted);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--text-muted);padding:0 0 16px;font-size:15px}
+#form,#done{scroll-margin-top:92px}
+.done ul{padding-left:22px;display:grid;gap:6px;color:var(--text-muted)}
+/* мини-проверка */
+.quick{position:relative;border-radius:30px;background:var(--surface-solid);border:1px solid var(--border-bright);padding:clamp(22px,4.5vw,40px)}
+.qrow{display:flex;gap:10px;flex-wrap:wrap}
+.qrow input{flex:1 1 260px}
+.qrow .btn{flex:0 0 auto}
+.qhint{color:var(--text-muted);font-size:13.5px;margin-top:10px}
+.qhint a{color:var(--text-muted)}
+.qload{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--text-muted);font-size:15px}
+.spin{width:20px;height:20px;border-radius:50%;border:2px solid var(--border-bright);border-top-color:var(--accent);animation:sp 0.8s linear infinite;flex:0 0 auto}
+@keyframes sp{to{transform:rotate(360deg)}}
+.qres{margin-top:26px;display:flex;flex-direction:column;gap:16px}
+.qhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.qhead h3{font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em;overflow-wrap:anywhere}
+.qhead small{color:var(--text-muted);font-size:13px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--border-bright)}
+.dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;display:inline-block}
+.dot.bad{background:#F43F5E}.dot.warn{background:#F59E0B}.dot.ok{background:#22C55E}
+.qlist{list-style:none;display:flex;flex-direction:column;gap:8px}
+.qlist li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start;padding:14px 16px;border-radius:var(--radius-md);border:1px solid var(--border);background:rgba(255,255,255,.03)}
+[data-theme="light"] .qlist li{background:rgba(255,255,255,.82)}
+.qlist .dot{margin-top:7px}
+.qlist b{font-size:15px;font-weight:600}
+.qlist p{grid-column:2;color:var(--text-muted);font-size:14px}
+.qnote{color:var(--text-muted);font-size:14px;border-left:2px solid var(--border-bright);padding-left:12px}
+.qerr{margin-top:18px;padding:16px;border-radius:var(--radius-md);border:1px solid var(--border-bright);color:var(--text)}
+.qcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.report{border-radius:var(--radius-lg);border:1px solid var(--border-bright);background:var(--surface-solid);overflow:hidden}
+.rep-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;padding:18px 22px;border-bottom:1px solid var(--border)}
+.rep-top b{font-size:16px}.rep-top span{color:var(--text-muted);font-size:13px}
+.rep-body{padding:8px 22px 22px}
+.rep-grp{margin-top:18px}
+.rep-grp h3{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted);margin-bottom:4px}
+.rep-item{padding:14px 0;border-top:1px solid var(--border)}
+.rep-grp h3+.rep-item{border-top:0}
+.rep-item h4{font-size:15.5px;margin-bottom:6px}
+.rep-item dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px}
+.rep-item dt{color:var(--text-muted)}
+.rep-item dd{margin:0}
+.rep-sum{margin-top:18px;padding:16px;border-radius:var(--radius-md);background:rgba(255,255,255,.04);border:1px solid var(--border);font-size:14.5px}
+[data-theme="light"] .rep-sum{background:#F4F5F8}
+@media (max-width:560px){.rep-item dl{grid-template-columns:minmax(0,1fr)}.rep-item dd{margin-bottom:6px}.qrow .btn{flex:1 1 auto}.rep-top,.rep-body{padding-left:16px;padding-right:16px}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+@media (max-width:760px){.grid3,.steps{grid-template-columns:minmax(0,1fr)}.sec{margin-top:44px}}
+@media (min-width:761px) and (max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* Документы — общий стиль страниц оферты, гарантии, политики и согласия */
+.draft{position:relative;z-index:1;max-width:860px;margin:18px auto 0;padding:12px 18px;border:1px dashed var(--err);border-radius:var(--radius-md);color:var(--err);font-size:14px}
+.doc-h h1{font-size:clamp(30px,5vw,46px);line-height:1.08;margin-bottom:14px}
+.doc-h p{color:var(--text-muted);max-width:64ch}
+.doc{margin-top:34px;display:flex;flex-direction:column;gap:14px}
+.doc section{border:1px solid var(--border);background:rgba(255,255,255,.03);border-radius:var(--radius-lg);padding:clamp(18px,3.4vw,28px)}
+[data-theme="light"] .doc section{background:rgba(255,255,255,.82)}
+.doc h2{font-size:clamp(19px,2.4vw,23px);line-height:1.25;margin-bottom:12px;display:flex;gap:12px;align-items:baseline}
+.doc h2 .n{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--text-muted);min-width:22px}
+.doc p,.doc li{color:var(--text);font-size:15.5px;max-width:72ch}
+.doc p+p,.doc p+ul,.doc ul+p,.doc p+.tbl,.doc .tbl+p,.doc ol+p,.doc .tbl+ul{margin-top:12px}
+.doc ul{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.doc .muted{color:var(--text-muted)}
+.doc b{font-weight:700}
+.doc a{color:var(--accent)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+.tbl th{font-weight:600;color:var(--text-muted);font-size:13px;letter-spacing:.03em}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:last-child{white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding-left:0!important}
+.steps li{counter-increment:s;position:relative;padding-left:38px;min-height:26px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--btn-grad);color:var(--btn-ink)}
+.req{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;font-size:15px}
+.req dt{color:var(--text-muted)}
+.docs-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.docs-nav a{font-size:13px;padding:7px 13px;border-radius:999px;border:1px solid var(--border-bright);color:var(--text-muted);text-decoration:none}
+.docs-nav a[aria-current]{background:var(--chip-on);color:var(--chip-on-ink);border-color:transparent}
+.docs-nav a:hover{color:var(--text)}
+@media (max-width:600px){.tbl{font-size:14px}.tbl th,.tbl td{padding:9px 6px}.tbl td:last-child{white-space:normal}.req{grid-template-columns:1fr;gap:2px}.req dd{margin-bottom:8px}}
+@media print{#chromeCanvas,.header-wrap,.draft,.docs-nav{display:none}.doc section{border:0;padding:0 0 12px}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<canvas id="chromeCanvas" aria-hidden="true"></canvas>
+
+<div class="header-wrap">
+<header class="header">
+<a class="logo" href="/" aria-label="AC+ Team, на главную"><span class="logo-chrome">AC+</span><span class="logo-tag">TEAM</span></a>
+<div class="header-actions">
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+</button>
+<a class="btn btn-glass small" href="/" aria-label="На главную">← <span class="home-txt">На главную</span></a>
+</div>
+</header>
+</div>
+
+<div class="draft" id="draft">ЧЕРНОВИК для согласования в команде. Перед публикацией текст проверяет ответственный за юридическую часть; эту плашку удаляем.</div>
+<div class="wrap">
+<header class="intro doc-h">
+<div class="eyebrow"><i aria-hidden="true"></i>Редакция от 20.12.2026</div>
+<h1>Политика обработки <span class="serif">персональных данных</span></h1>
+<p>Какие данные посетителей сайта acplusteam.ru и клиентов мы получаем, зачем, кому передаём и как вы можете ими управлять.</p>
+<nav class="docs-nav" aria-label="Документы"><a href="oferta.html">Договор-оферта</a><a href="garantiya.html">Порядок работы и гарантия</a><a href="privacy.html" aria-current="page">Политика обработки ПДн</a><a href="soglasie.html">Согласие на обработку ПДн</a></nav>
+</header>
+<main class="doc">
+<section><h2><span class="n">01</span>Общие положения</h2>
+<p>Политика определяет порядок обработки и защиты персональных данных посетителей сайта https://acplusteam.ru (далее — Сайт), пользователей Telegram-бота @acplus_team_bot и заказчиков в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+<p>Оператор персональных данных — Соболев Илья Алексеевич, плательщик налога на профессиональный доход, ИНН 682010234986 (далее — Оператор). Сайт и бот работают под названием AC+ Team.</p>
+<p>По всем вопросам о персональных данных пишите на <a href="mailto:team.ac.plus@gmail.com">team.ac.plus@gmail.com</a>.</p>
+</section>
+<section><h2><span class="n">02</span>Цели и состав данных</h2>
+<table class="tbl"><thead><tr><th>Цель</th><th>Данные и основание</th></tr></thead><tbody>
+<tr><td>Обработка заявок, анкет и заявок на проверку сайта, обратная связь, переписка о проекте</td><td>Имя; контакт (телефон, имя пользователя Telegram или e-mail); тип проекта; адрес сайта и описание проблемы; текст сообщения и ответы анкеты; при общении через бота — идентификатор, имя и имя пользователя в Telegram, содержание переписки.<br><span class="muted">Основание: согласие.</span></td></tr>
+<tr><td>Заключение и исполнение договора, выдача чеков</td><td>ФИО или наименование Заказчика, контакт, сведения о платежах, переписка о проекте.<br><span class="muted">Основание: исполнение договора, стороной которого является субъект (п. 5 ч. 1 ст. 6 152-ФЗ).</span></td></tr>
+<tr><td>Защита Сайта от спама и злоупотреблений</td><td>IP-адрес, время и количество обращений к формам и к мини-проверке сайта. Хранятся только для подсчёта попыток и удаляются автоматически.<br><span class="muted">Основание: законный интерес Оператора в безопасной работе Сайта.</span></td></tr>
+<tr><td>Анализ посещаемости и улучшение Сайта</td><td>Cookie и иные онлайн-идентификаторы, IP-адрес, сведения о браузере и устройстве, действия на Сайте, дата и время посещения, источник перехода.<br><span class="muted">Основание: согласие, которое посетитель даёт кнопкой «Принять» в уведомлении о cookie.</span></td></tr>
+</tbody></table>
+<p>Действия с данными: сбор, запись, систематизация, накопление, хранение, уточнение, извлечение, использование, передача (предоставление, доступ) лицам, обрабатывающим данные по поручению Оператора, обезличивание, удаление, уничтожение.</p>
+</section>
+<section><h2><span class="n">03</span>Порядок и сроки обработки</h2>
+<p>Обработка ведётся с использованием средств автоматизации. Оператор обрабатывает только данные, нужные для указанных целей, и не принимает на их основе решений, порождающих для вас юридические последствия.</p>
+<p>Доступ к заявкам есть у Оператора и участников команды AC+ Team, которые работают над проектом по его поручению и обязаны соблюдать конфиденциальность.</p>
+<p>Данные хранятся до достижения цели обработки или до отзыва согласия, если более долгий срок не требуется по закону или договору (например, сведения о платежах). После этого они удаляются.</p>
+</section>
+<section><h2><span class="n">04</span>Сторонние сервисы</h2>
+<ul>
+<li><b>Yandex Cloud</b> (ООО «Яндекс.Облако», Россия) — размещение Сайта, приём заявок и хранение анкет.</li>
+<li><b>Яндекс Метрика</b> (ООО «Яндекс», Россия) — статистика посещений, только если вы нажали «Принять» в уведомлении о cookie.</li>
+<li><b>Telegram</b> (за рубежом) — доставка заявок команде в закрытую группу и переписка с клиентом через бота.</li>
+<li><b>Netlify</b> (Netlify, Inc., США) — техническая пересылка сообщений между Сайтом и Telegram.</li>
+<li><b>Google Fonts</b> (Google LLC, США) — загрузка шрифтов Сайта: сервису становятся известны IP-адрес и сведения о браузере.</li>
+</ul>
+<p>Оператор не продаёт персональные данные и не передаёт их третьим лицам для их собственных маркетинговых целей.</p>
+</section>
+<section><h2><span class="n">05</span>Трансграничная передача</h2>
+<p>Часть данных передаётся за пределы Российской Федерации сервисам, отмеченным выше как зарубежные, только в объёме, необходимом для доставки заявки команде, переписки с вами и отображения Сайта. Оператор уведомляет Роскомнадзор о трансграничной передаче в порядке, установленном законом.</p>
+</section>
+<section><h2><span class="n">06</span>Cookie и аналитика</h2>
+<p>Cookie и похожие технологии — небольшие записи в браузере. Без вашего согласия Сайт сохраняет только необходимое: выбранную тему оформления и ваш ответ в уведомлении о cookie.</p>
+<p>Яндекс Метрика включается, только если вы нажали «Принять». Изменить решение можно в любой момент, очистив данные сайта в браузере: уведомление о cookie появится снова.</p>
+</section>
+<section><h2><span class="n">07</span>Ваши права</h2>
+<ul>
+<li>узнать, какие ваши данные обрабатываются и как;</li>
+<li>потребовать уточнить, заблокировать или удалить данные;</li>
+<li>отозвать согласие на обработку;</li>
+<li>обжаловать действия Оператора в Роскомнадзоре или в суде.</li>
+</ul>
+<p>Для этого напишите на <a href="mailto:team.ac.plus@gmail.com">team.ac.plus@gmail.com</a>. Оператор ответит в сроки, установленные законом, — не позднее 10 рабочих дней.</p>
+</section>
+<section><h2><span class="n">08</span>Защита данных</h2>
+<p>Оператор принимает правовые, организационные и технические меры для защиты данных от неправомерного доступа, изменения, блокирования, копирования, распространения и удаления: соединение с Сайтом шифруется (HTTPS), хранилище заявок закрыто от посторонних, доступ к нему есть только у Оператора и команды.</p>
+</section>
+<section><h2><span class="n">09</span>Заключительные положения</h2>
+<p>Политика действует бессрочно до замены новой редакцией. Актуальная версия всегда доступна по адресу https://acplusteam.ru/privacy.html.</p>
+<p>Связанный документ: <a href="soglasie.html">Согласие на обработку персональных данных</a>.</p>
+</section>
+</main>
+</div>
+
+<footer class="sig"><span class="serif">AC+ Team, 2026</span><span>Соболев И. А., самозанятый, ИНН 682010234986 · <a href="oferta.html">Договор-оферта</a> · <a href="garantiya.html">Порядок работы и гарантия</a> · <a href="privacy.html">Политика обработки ПДн</a> · <a href="soglasie.html">Согласие на обработку ПДн</a></span></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+// тема — общая с главной (ключ acplus-theme)
+const tt=$("#themeToggle"),TKEY="acplus-theme";
+const setTheme=(m,save)=>{document.documentElement.dataset.theme=m;if(save){try{localStorage.setItem(TKEY,m)}catch(e){}}const l=m==="light"?"Включить тёмную тему":"Включить светлую тему";tt.setAttribute("aria-label",l);tt.title=l};
+setTheme(document.documentElement.dataset.theme||"dark",false);
+tt.onclick=()=>setTheme(document.documentElement.dataset.theme==="light"?"dark":"light",true);
+matchMedia("(prefers-color-scheme: light)").addEventListener("change",e=>{try{if(localStorage.getItem(TKEY))return}catch(_){}setTheme(e.matches?"light":"dark",false)});
+
+</script>
+<script>
+// мягкое фоновое свечение, как на главной (снижено для слабых устройств, пауза в фоне)
+(function(){const c=document.getElementById("chromeCanvas"),x=c&&c.getContext("2d");if(!x)return;
+const rm=matchMedia("(prefers-reduced-motion: reduce)").matches,low=rm||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||innerWidth<=768;
+const S=low?.25:.35,FI=low?1000/15:1000/30;let w=0,h=0,t=0,last=0,raf=null;
+const rs=()=>{w=c.width=Math.max(1,Math.floor(innerWidth*S));h=c.height=Math.max(1,Math.floor(innerHeight*S))};let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(rs,150)},{passive:true});rs();
+const fr=()=>{x.clearRect(0,0,w,h);const L=document.documentElement.dataset.theme==="light",g=x.createRadialGradient(w*(.5+Math.sin(t)*.12),h*.18,0,w*.5,h*.2,Math.max(w,h)*.55);
+g.addColorStop(0,L?"rgba(167,139,250,.16)":"rgba(167,139,250,.12)");g.addColorStop(.45,L?"rgba(56,189,248,.08)":"rgba(56,189,248,.04)");g.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=g;x.fillRect(0,0,w,h)};
+const loop=n=>{if(document.hidden){raf=null;return}if(n-last>=FI){t+=.004*Math.min(last?(n-last)/16.67:1,4);last=n;fr()}raf=requestAnimationFrame(loop)};
+fr();if(!rm){raf=requestAnimationFrame(loop);document.addEventListener("visibilitychange",()=>{if(!document.hidden&&!raf){last=performance.now();raf=requestAnimationFrame(loop)}})}})();
+</script>
+</body>
+</html>
